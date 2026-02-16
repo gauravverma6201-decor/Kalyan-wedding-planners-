@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaurav Events - h</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f0f2f5; color: #333; }
+        header { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #fff; padding: 30px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h1 { margin: 0; font-size: 2.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+        section { max-width: 800px; margin: 20px auto; padding: 25px; background: #fff; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        h2 { color: #d63384; border-bottom: 2px solid #f8bbd0; padding-bottom: 10px; margin-top: 0; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 15px; }
+        .card { background: #fff9fb; padding: 20px; border-radius: 10px; border-left: 5px solid #d63384; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card h3 { margin: 0; color: #333; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; overflow: hidden; border-radius: 10px; }
+        th, td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
+        th { background-color: #d63384; color: white; font-weight: bold; }
+        tr:hover { background-color: #fff0f5; }
+        .contact-info { background: #212529; color: #f8f9fa; text-align: center; }
+        .contact-info h2 { color: #f8f9fa; border-bottom-color: #495057; }
+        .btn-call { display: inline-block; background: #25d366; color: white; padding: 10px 20px; border-radius: 50px; text-decoration: none; margin-top: 10px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Gaurav Events & Decoration</h1>
+        <p>आपके खास पलों को और भी यादगार बनाना हमारा काम है</p>
+    </header>
+
+    <section id="events">
+        <h2>इवेंट्स कैटेगरी</h2>
+        <div class="grid">
+            <div class="card"><h3>हल्दी</h3><p>रॉयल स्टेज और पैसेज डेकोरेशन</p></div>
+            <div class="card"><h3>शादी</h3><p>भव्य मंडप और प्रीमियम लाइटिंग</p></div>
+            <div class="card"><h3>तिलक</h3><p>ट्रेडिशनल तिलक स्पेशल सेटअप</p></div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <h2>प्राइस लिस्ट (शुरुआती कीमत)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>सर्विस का नाम</th>
+                    <th>कीमत (Starting From)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>हल्दी सेटअप (Haldii)</td>
+                    <td>₹20,000</td>
+                </tr>
+                <tr>
+                    <td>वेडिंग स्टेज (Wedding)</td>
+                    <td>₹70,000</td>
+                </tr>
+                <tr>
+                    <td>तिलक सेटअप (Tilak)</td>
+                    <td>₹30,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <h2>बुकिंग के लिए संपर्क करें</h2>
+        <p>📞 <strong>मोबाइल:</strong> 6201928158 / 6203922298</p>
+        <p>✉️ <strong>ईमेल:</strong> gauravverma6201@gmail.com</p>
+        <a href="tel:6201928158" class="btn-call">अभी कॉल करें</a>
+    </section>
+
+</body>
+</html>
+
